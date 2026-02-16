@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Booking</title>
+<link rel="stylesheet" href="style.css">
+<script src="script.js"></script>
+</head>
+<body>
+<nav> ...same nav... </nav>
+
+<section>
+<h2>Book Your Trip</h2>
+<form onsubmit="return validateForm()">
+<input type="text" placeholder="Full Name" required>
+<input type="email" placeholder="Email" required>
+<input type="date" id="date" required>
+
+<select required>
+<option value="">Select Destination</option>
+<option>Paris</option>
+<option>Maldives</option>
+<option>Dubai</option>
+<option>Tokyo</option>
+</select>
+
+<select required>
+<option value="">Select Package</option>
+<option>Basic</option>
+<option>Premium</option>
+<option>Luxury</option>
+</select>
+
+<button type="submit">Book Now</button>
+</form>
+</section>
+
+<footer>© 2026 CyberTravel</footer>
+</body>
+</html>
